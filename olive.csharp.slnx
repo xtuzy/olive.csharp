@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/解决方案项/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="olive.csharp/olive.csharp.csproj" />
+  <Project Path="test/test.csproj" Id="7ffb6b5f-4837-4d16-9593-37d63e7f2ae0" />
+</Solution>
